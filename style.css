@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+h1, h2 {
+  color: #333;
+}
+
+.products {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.product {
+  background: white;
+  width: 220px;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.product img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 6px 10px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+a {
+  color: blue;
+  text-decoration: none;
+}
